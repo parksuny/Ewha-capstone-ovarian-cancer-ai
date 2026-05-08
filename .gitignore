@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data files
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+preprocessed/
+split_metadata/
+
+*.csv
+*.xlsx
+*.xls
+*.json
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Medical images
+*.dcm
+*.nii
+*.nii.gz
+*.png
+*.jpg
+*.jpeg
+
+# Model files
+model/
+models/
+checkpoints/
+weights/
+runs/
+outputs/
+results/
+
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+
+# RAG / Vector DB
+faiss_index/
+*.faiss
+*.index
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+download/
+.ipynb_checkpoints/
+.env
+.env.*
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.dcm
+*.nii
+*.nii.gz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.pkl
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
